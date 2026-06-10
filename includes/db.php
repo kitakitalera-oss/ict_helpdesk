@@ -11,5 +11,5 @@ try {
     $conn = $pdo;
 } catch (PDOException $e) {
     error_log($e->getMessage());
-    die('Database Connection Failed');
+    die('Database Connection Failed: ' . htmlspecialchars($e->getMessage()));
 }

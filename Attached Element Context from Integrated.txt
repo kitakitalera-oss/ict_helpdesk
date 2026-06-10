@@ -1,0 +1,70 @@
+Attached Element Context from Integrated Browser
+
+Element: div.site-banner
+
+URL: http://localhost/ict_helpdesk/director.php
+
+HTML Path: div.page-shell > div.site-banner
+
+Outer HTML:
+```html
+<div class="site-banner">
+                <div style="display: flex; align-items: center;">
+                    <img src="image/logo.png" alt="Laikipia County Logo">
+                    <div>
+                        <div class="agency-name">Laikipia County Government</div>
+                        <div class="service-name">ICT Helpdesk Case Management System</div>
+                    </div>
+                </div>
+                <div class="site-note">Laikipia County Official Service</div>
+            </div>
+```
+
+Dimensions:
+- top: 0px
+- left: 0px
+- width: 595px
+- height: 130px
+
+CSS:
+```css
+* { box-sizing: border-box; }
+.site-banner { background: linear-gradient(90deg, #1b6f3f 0%, #2a9d5f 100%);
+    color: white;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem; }
+
+/* Inherited */
+body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; color: var(--text) }
+
+/* Resolved values */
+padding: 16px 20px;
+align-items: center;
+background-attachment: scroll;
+background-clip: border-box;
+background-color: rgba(0, 0, 0, 0);
+background-image: linear-gradient(90deg, rgb(27, 111, 63) 0%, rgb(42, 157, 95) 100%);
+background-origin: padding-box;
+background-position-x: 0%;
+background-position-y: 0%;
+background-repeat: repeat;
+background-size: auto;
+box-sizing: border-box;
+color: rgb(255, 255, 255);
+column-gap: 12px;
+display: flex;
+flex-wrap: wrap;
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+height: 129.583px;
+justify-content: space-between;
+row-gap: 12px;
+unicode-bidi: isolate /*UA*/;
+width: 594.667px;
+
+/* CSS variables */
+--text: #1f2937;
+```
